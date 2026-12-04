@@ -1,0 +1,50 @@
+{
+ "1234567890": {
+  "status": "InTransit",
+  "desc": "Shipment on hold - customs clearance in progress, CINCINNATI HUB",
+  "time": "2026-11-30T14:20:00"
+ },
+ "1Z999AA10123456784": {
+  "status": "InTransit",
+  "desc": "Departed from facility, LOUISVILLE KY",
+  "time": "2026-12-03T22:10:00"
+ },
+ "771234567890": {
+  "status": "Exception",
+  "desc": "Delivery exception: incorrect address - customer contacted",
+  "time": "2026-12-03T10:05:00"
+ },
+ "9876543210": {
+  "status": "Delivered",
+  "desc": "Delivered - signed by MUELLER",
+  "time": "2026-11-29T11:30:00"
+ },
+ "EE123456789CN": {
+  "status": "InTransit",
+  "desc": "Dispatched from Shanghai International Mail Center",
+  "time": "2026-11-27T08:00:00"
+ },
+ "LX987654321CN": {
+  "status": "InTransit",
+  "desc": "Arrived at destination country, awaiting customs",
+  "time": "2026-11-29T16:00:00"
+ },
+ "5555512345": {
+  "status": "AvailableForPickup",
+  "desc": "Available for pickup at DHL ServicePoint PARIS 11",
+  "time": "2026-11-30T09:15:00"
+ },
+ "779999000111": {
+  "fail": "HTTP 503 Service Unavailable"
+ },
+ "772222333444": {
+  "status": "OutForDelivery",
+  "desc": "On FedEx vehicle for delivery, DALLAS TX",
+  "time": "2026-12-04T07:40:00"
+ },
+ "1Z999AA10198765432": {
+  "status": "Delivered",
+  "desc": "Delivered, front desk",
+  "time": "2026-12-04T08:50:00"
+ }
+}

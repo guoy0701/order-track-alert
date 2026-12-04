@@ -1,0 +1,13 @@
+{
+ "stale_days": 6,
+ "stale_days_by_country": {
+  "US": 4,
+  "GB": 4,
+  "DE": 5,
+  "FR": 5,
+  "AU": 6,
+  "BR": 10
+ },
+ "pickup_days": 2,
+ "remind_hours": 24
+}
